@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FC Eddy · Billetter (konceptdemo)</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Konceptdemo af et 3D stadion med billetsalg til det opdigtede hold FC Eddy. Lavet af ED. Web Works.">
+<meta name="theme-color" content="#f2efe8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2l12 4v10c0 7-5 12-12 14C9 28 4 23 4 16V6z' fill='%230b1b3a'/%3E%3Ctext x='16' y='21' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='%23f2efe8'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/barlow-cond-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="vendor/three.module.min.js">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="s-loading">
+<div id="bg" aria-hidden="true"><h1><span>FC</span> <span>EDDY</span></h1></div>
+<canvas id="c" role="img" aria-label="3D model af FC Eddys stadion. Brug knapperne eller tryk på stadionet for at vælge en plads."></canvas>
+
+<div id="ui">
+  <div id="banner">Koncept lavet af <a href="https://edwebworks.com/" target="_blank" rel="noopener">ED. Web Works</a> · Fiktivt hold</div>
+  <header id="top">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M16 2l12 4v10c0 7-5 12-12 14C9 28 4 23 4 16V6z" fill="#0b1b3a"/><text x="16" y="21" font-family="Barlow Condensed, Arial" font-weight="800" font-size="16" text-anchor="middle" fill="#f2efe8">E</text></svg>
+      <span>FC Eddy</span>
+    </div>
+    <div id="step" aria-live="polite"></div>
+    <button id="toOverview" class="link" type="button" hidden>Til oversigten</button>
+  </header>
+
+  <section id="card" class="glass" aria-live="polite" tabindex="-1"></section>
+  <div id="tip" role="status"></div>
+  <div id="loading">Indlæser stadion</div>
+  <div id="nogl" class="glass" hidden>
+    <p><strong>Din browser kan ikke vise 3D lige nu.</strong></p>
+    <p>Prøv en nyere browser eller en anden enhed. Det her er en konceptdemo af et stadion med billetsalg.</p>
+  </div>
+</div>
+<noscript><div id="nogl" class="glass" style="display:block;position:fixed;left:20px;bottom:20px;padding:16px;z-index:5"><p>Demoen kræver JavaScript.</p></div></noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
