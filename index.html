@@ -81,7 +81,8 @@ h2{font-weight:400;font-size:clamp(30px,3.7vw,54px);line-height:1.06;letter-spac
 
 /* eksempler */
 
-.demo .shot{display:block;background:#e3ded5;aspect-ratio:16/10;overflow:hidden}
+.demo .shot{position:relative;display:block;background:#e3ded5;aspect-ratio:16/10;overflow:hidden}
+.demo .badge{position:absolute;left:12px;bottom:12px;z-index:1;font-size:13px;line-height:1;padding:6px 10px;border:1px solid var(--ink);border-radius:99px;background:var(--bg);color:var(--ink);pointer-events:none}
 .demo .shot img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .demo .shot:hover img{transform:scale(1.025)}
 .demo .cap{display:flex;justify-content:space-between;gap:16px;margin-top:16px;align-items:baseline}
@@ -227,37 +228,37 @@ input::placeholder,textarea::placeholder{color:#8f897f}
   <div class="rail-wrap">
    <ul class="rail" id="rail" tabindex="0" aria-label="Eksempler på hjemmesider, rul vandret">
     <li class="demo">
-     <a class="shot" href="demoer/pizza/" tabindex="-1" aria-hidden="true"><img src="demoer/thumbs/pizza.webp?v=3" alt="" width="800" height="500" loading="lazy" decoding="async"></a>
+     <a class="shot" href="demoer/pizza/" tabindex="-1" aria-hidden="true"><img src="demoer/thumbs/pizza.webp?v=3" alt="" width="800" height="500" loading="lazy" decoding="async"><span class="badge">Demo</span></a>
      <div class="cap"><h3>Pizzeria Lucca</h3><span class="cat">Pizzeria</span></div>
      <a class="tl" href="demoer/pizza/" aria-label="Se demoen til Pizzeria Lucca">Se demo →</a>
     </li>
     <li class="demo">
-     <a class="shot" href="demoer/arkitekt/" tabindex="-1" aria-hidden="true"><img src="demoer/thumbs/arkitekt.webp?v=3" alt="" width="800" height="500" loading="lazy" decoding="async"></a>
+     <a class="shot" href="demoer/arkitekt/" tabindex="-1" aria-hidden="true"><img src="demoer/thumbs/arkitekt.webp?v=3" alt="" width="800" height="500" loading="lazy" decoding="async"><span class="badge">Demo</span></a>
      <div class="cap"><h3>Vang Arkitekter</h3><span class="cat">Arkitekt &amp; tegnestue</span></div>
      <a class="tl" href="demoer/arkitekt/" aria-label="Se demoen til tegnestuen Vang Arkitekter">Se demo →</a>
     </li>
     <li class="demo">
-     <a class="shot" href="demoer/biler/" tabindex="-1" aria-hidden="true"><img src="demoer/thumbs/biler.webp?v=3" alt="" width="800" height="500" loading="lazy" decoding="async"></a>
+     <a class="shot" href="demoer/biler/" tabindex="-1" aria-hidden="true"><img src="demoer/thumbs/biler.webp?v=3" alt="" width="800" height="500" loading="lazy" decoding="async"><span class="badge">Demo</span></a>
      <div class="cap"><h3>Holst Klassiske Biler</h3><span class="cat">Klassiske biler &amp; værksted</span></div>
      <a class="tl" href="demoer/biler/" aria-label="Se demoen til Holst Klassiske Biler">Se demo →</a>
     </li>
     <li class="demo">
-     <a class="shot" href="demoer/frisor/" tabindex="-1" aria-hidden="true"><img src="demoer/thumbs/frisor.webp?v=3" alt="" width="800" height="500" loading="lazy" decoding="async"></a>
+     <a class="shot" href="demoer/frisor/" tabindex="-1" aria-hidden="true"><img src="demoer/thumbs/frisor.webp?v=3" alt="" width="800" height="500" loading="lazy" decoding="async"><span class="badge">Demo</span></a>
      <div class="cap"><h3>Saks &amp; Sølv</h3><span class="cat">Frisørsalon</span></div>
      <a class="tl" href="demoer/frisor/" aria-label="Se demoen til frisørsalonen Saks og Sølv">Se demo →</a>
     </li>
     <li class="demo">
-     <a class="shot" href="demoer/cafe/" tabindex="-1" aria-hidden="true"><img src="demoer/thumbs/cafe.webp?v=3" alt="" width="800" height="500" loading="lazy" decoding="async"></a>
+     <a class="shot" href="demoer/cafe/" tabindex="-1" aria-hidden="true"><img src="demoer/thumbs/cafe.webp?v=3" alt="" width="800" height="500" loading="lazy" decoding="async"><span class="badge">Demo</span></a>
      <div class="cap"><h3>Café Kornblomst</h3><span class="cat">Café &amp; brunch</span></div>
      <a class="tl" href="demoer/cafe/" aria-label="Se demoen til Café Kornblomst">Se demo →</a>
     </li>
     <li class="demo">
-     <a class="shot" href="demoer/tomrer/" tabindex="-1" aria-hidden="true"><img src="demoer/thumbs/tomrer.webp?v=3" alt="" width="800" height="500" loading="lazy" decoding="async"></a>
+     <a class="shot" href="demoer/tomrer/" tabindex="-1" aria-hidden="true"><img src="demoer/thumbs/tomrer.webp?v=3" alt="" width="800" height="500" loading="lazy" decoding="async"><span class="badge">Demo</span></a>
      <div class="cap"><h3>Kvist &amp; Søn</h3><span class="cat">Tømrer &amp; håndværk</span></div>
      <a class="tl" href="demoer/tomrer/" aria-label="Se demoen til tømrerfirmaet Kvist og Søn">Se demo →</a>
     </li>
     <li class="demo">
-     <a class="shot" href="demoer/fysio/" tabindex="-1" aria-hidden="true"><img src="demoer/thumbs/fysio.webp?v=3" alt="" width="800" height="500" loading="lazy" decoding="async"></a>
+     <a class="shot" href="demoer/fysio/" tabindex="-1" aria-hidden="true"><img src="demoer/thumbs/fysio.webp?v=3" alt="" width="800" height="500" loading="lazy" decoding="async"><span class="badge">Demo</span></a>
      <div class="cap"><h3>Klinik Kerne</h3><span class="cat">Fysioterapi &amp; klinik</span></div>
      <a class="tl" href="demoer/fysio/" aria-label="Se demoen til fysioterapiklinikken Klinik Kerne">Se demo →</a>
     </li>
