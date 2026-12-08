@@ -89,6 +89,24 @@ h2{font-weight:400;font-size:clamp(30px,3.7vw,54px);line-height:1.06;letter-spac
 .demo p{color:var(--g);margin-top:4px}
 .demo .tl{display:inline-block;margin-top:12px;font-size:15px}
 
+/* case */
+.case{grid-column:1/-1}
+.case-shot{position:relative;margin-left:calc(-1 * var(--pad));margin-right:calc(-1 * var(--pad))}
+.case-shot a{display:block;background:#e7e2d8;aspect-ratio:16/9;overflow:hidden}
+.case-shot img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.case-shot a:hover img{transform:scale(1.015)}
+.case-kicker{display:inline-block;font-size:13px;line-height:1;padding:6px 10px;border:1px solid var(--ink);border-radius:99px;margin-bottom:14px}
+.case-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px 40px;margin-top:clamp(28px,4vw,40px)}
+.case-head h2{font-weight:400;font-size:clamp(44px,5.6vw,80px);line-height:.96;letter-spacing:-.045em;max-width:none}
+.case-meta{flex:none;font-size:15px;color:var(--g);padding-bottom:10px;text-align:right}
+.case-meta a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.case-beats{display:grid;grid-template-columns:1.2fr .85fr 1.15fr;gap:28px 36px;margin-top:22px;padding-top:22px;border-top:1px solid var(--line)}
+.case-beats h3{font-weight:400;font-size:14px;letter-spacing:-.01em;margin-bottom:8px}
+.case-beats p{color:var(--g)}
+.case-beats .result p{color:#3a3733}
+.case-beats .tl{display:inline-block;margin-top:16px;font-size:15px}
+.ex-rest{grid-column:1/-1;margin-top:clamp(72px,10vh,112px);padding-top:28px;border-top:1px solid var(--line)}
+
 
 /* proces */
 .steps{list-style:none;margin-top:56px;border-bottom:1px solid var(--line)}
@@ -147,6 +165,7 @@ input::placeholder,textarea::placeholder{color:#8f897f}
 .form-done h3{font-weight:400;font-size:28px;letter-spacing:-.02em}
 .form-done p{color:var(--on-dark);margin-top:10px}
 .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.16);margin-top:clamp(80px,12vh,140px);padding-top:22px;font-size:14px;color:var(--on-dark)}
+.foot .legal{flex:1 1 18rem;min-width:0}
 .foot a{color:#fff}
 .foot nav{display:flex;gap:24px}
 
@@ -173,6 +192,9 @@ input::placeholder,textarea::placeholder{color:#8f897f}
  .contact h2,.contact .side,form{grid-column:1/-1}
  form{grid-row:auto;margin-top:48px}
  .row2{grid-template-columns:1fr}
+ .case-head{flex-direction:column;align-items:flex-start;gap:8px}
+ .case-meta{text-align:left;padding-bottom:0}
+ .case-beats{grid-template-columns:1fr;gap:22px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
@@ -203,7 +225,7 @@ input::placeholder,textarea::placeholder{color:#8f897f}
 .faq details p{color:var(--g);margin-top:12px;max-width:62ch}
 .contact .side a.tel{text-decoration:underline}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://edwebworks.com/#ed","name":"ED. Web Works","alternateName":"ED.","url":"https://edwebworks.com/","email":"edwebworks@outlook.com","telephone":"+45 26 57 94 81","contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+45 26 57 94 81","email":"edwebworks@outlook.com","availableLanguage":["da","en"],"hoursAvailable":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"06:00","closes":"20:00"}},"description":"Simple, fast websites for all kinds of businesses. Fixed price, a free demo before you pay and weekly status updates. Based in Copenhagen, Denmark, working remotely."},{"@type":"WebPage","@id":"https://edwebworks.com/en/","url":"https://edwebworks.com/en/","name":"ED. Web Works | Websites for businesses, built remotely from Copenhagen","inLanguage":"en","isPartOf":{"@type":"WebSite","@id":"https://edwebworks.com/#website","url":"https://edwebworks.com/","name":"ED. Web Works"},"about":{"@id":"https://edwebworks.com/#ed"}},{"@type":"FAQPage","@id":"https://edwebworks.com/en/#faq","mainEntity":[{"@type":"Question","name":"How much does a website cost?","acceptedAnswer":{"@type":"Answer","text":"Basic is from $799 and Growth is from $1,499. Custom is quoted on request, and Care is an optional monthly add on at $49 a month. All prices are excl. VAT, so send me a message and you will get a clear, fixed price before we begin."}},{"@type":"Question","name":"What is included in the price?","acceptedAnswer":{"@type":"Answer","text":"Setting up your site is included. Domain and hosting are covered by the Care add on, so you do not pay for them anywhere else. You can use your own logo and photos. If you do not have a logo, I can design one for you by agreement. Photography can be arranged separately."}},{"@type":"Question","name":"Do you work with businesses outside Denmark?","acceptedAnswer":{"@type":"Answer","text":"Yes. I am based in Copenhagen, Denmark, and I work remotely, so it does not matter where your business is. We can talk by phone or video, and you follow the progress through a link."}},{"@type":"Question","name":"Do I have to pay for the demo?","acceptedAnswer":{"@type":"Answer","text":"No. The demo is free and there is no commitment. You see what your site could look like, and only if you want to continue do we agree on a package and a price."}},{"@type":"Question","name":"How fast can my site be ready?","acceptedAnswer":{"@type":"Answer","text":"Usually within a few days once I have your copy, prices and photos. You get a status update every week along the way."}},{"@type":"Question","name":"What kinds of businesses do you build for?","acceptedAnswer":{"@type":"Answer","text":"All kinds, big and small. Smaller shops that often get overlooked are especially welcome. Hair and beauty salons are my main focus, but I also build for cafés, tradespeople and clinics."}},{"@type":"Question","name":"Can you help me get found on Google?","acceptedAnswer":{"@type":"Answer","text":"Every site is built to be fast and mobile friendly. With Growth I also write SEO copy. Nobody can promise a specific ranking on Google, but a good site makes it easier for customers to find you."}},{"@type":"Question","name":"Are the example sites in English?","acceptedAnswer":{"@type":"Answer","text":"The seven example sites are in Danish, because they were made for the Danish market. Your site will be written in the language your customers speak."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://edwebworks.com/#ed","name":"ED. Web Works","alternateName":"ED.","url":"https://edwebworks.com/","taxID":"46958713","vatID":"DK46958713","address":{"@type":"PostalAddress","streetAddress":"Ingrid Marievej 47","postalCode":"2500","addressLocality":"Valby","addressCountry":"DK"},"email":"edwebworks@outlook.com","telephone":"+45 26 57 94 81","contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+45 26 57 94 81","email":"edwebworks@outlook.com","availableLanguage":["da","en"],"hoursAvailable":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"06:00","closes":"20:00"}},"description":"Simple, fast websites for all kinds of businesses. Fixed price, a free demo before you pay and weekly status updates. Based in Copenhagen, Denmark, working remotely."},{"@type":"WebPage","@id":"https://edwebworks.com/en/","url":"https://edwebworks.com/en/","name":"ED. Web Works | Websites for businesses, built remotely from Copenhagen","inLanguage":"en","isPartOf":{"@type":"WebSite","@id":"https://edwebworks.com/#website","url":"https://edwebworks.com/","name":"ED. Web Works"},"about":{"@id":"https://edwebworks.com/#ed"}},{"@type":"FAQPage","@id":"https://edwebworks.com/en/#faq","mainEntity":[{"@type":"Question","name":"How much does a website cost?","acceptedAnswer":{"@type":"Answer","text":"Basic is from $799 and Growth is from $1,499. Custom is quoted on request, and Care is an optional monthly add on at $49 a month. All prices are excl. VAT, so send me a message and you will get a clear, fixed price before we begin."}},{"@type":"Question","name":"What is included in the price?","acceptedAnswer":{"@type":"Answer","text":"Setting up your site is included. Domain and hosting are covered by the Care add on, so you do not pay for them anywhere else. You can use your own logo and photos. If you do not have a logo, I can design one for you by agreement. Photography can be arranged separately."}},{"@type":"Question","name":"Do you work with businesses outside Denmark?","acceptedAnswer":{"@type":"Answer","text":"Yes. I am based in Copenhagen, Denmark, and I work remotely, so it does not matter where your business is. We can talk by phone or video, and you follow the progress through a link."}},{"@type":"Question","name":"Do I have to pay for the demo?","acceptedAnswer":{"@type":"Answer","text":"No. The demo is free and there is no commitment. You see what your site could look like, and only if you want to continue do we agree on a package and a price."}},{"@type":"Question","name":"How fast can my site be ready?","acceptedAnswer":{"@type":"Answer","text":"Usually within a few days once I have your copy, prices and photos. You get a status update every week along the way."}},{"@type":"Question","name":"What kinds of businesses do you build for?","acceptedAnswer":{"@type":"Answer","text":"All kinds, big and small. Smaller shops that often get overlooked are especially welcome. Hair and beauty salons are my main focus, but I also build for cafés, tradespeople and clinics."}},{"@type":"Question","name":"Can you help me get found on Google?","acceptedAnswer":{"@type":"Answer","text":"Every site is built to be fast and mobile friendly. With Growth I also write SEO copy. Nobody can promise a specific ranking on Google, but a good site makes it easier for customers to find you."}},{"@type":"Question","name":"Are the example sites in English?","acceptedAnswer":{"@type":"Answer","text":"The seven demo sites are in Danish, because they were made for the Danish market. The Café Deilig case links to the café's own site. Your site will be written in the language your customers speak."}}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -227,7 +249,35 @@ input::placeholder,textarea::placeholder{color:#8f897f}
   </div>
  </section>
 
- <section id="examples" class="sec w grid" aria-labelledby="examples-title">
+ <section id="examples" class="sec w grid" aria-label="Client and examples">
+  <article class="case" aria-labelledby="case-deilig">
+   <div class="case-shot">
+    <a href="https://deilig.dk/" tabindex="-1" aria-hidden="true"><img src="/cases/deilig.webp" alt="The homepage of deilig.dk" width="1600" height="900"></a>
+   </div>
+   <div class="case-head">
+    <div>
+     <p class="case-kicker">Client</p>
+     <h2 id="case-deilig">Café Deilig</h2>
+    </div>
+    <p class="case-meta"><a href="https://deilig.dk/">deilig.dk</a> · Café in Odense</p>
+   </div>
+   <div class="case-beats">
+    <div>
+     <h3>The problem</h3>
+     <p>Café Deilig needed to move deilig.dk before their previous provider turned off hosting and DNS on 30 November 2026. The website, table booking, takeaway and email had to keep working.</p>
+    </div>
+    <div>
+     <h3>What I did</h3>
+     <p>I moved deilig.dk to Cloudflare, in the café's own name, before the deadline.</p>
+    </div>
+    <div class="result">
+     <h3>The result</h3>
+     <p>The move happened without downtime. The website, table booking with DinnerBooking, takeaway with Lifepeaks and email kept working throughout. I now help them with the site on an ongoing basis.</p>
+     <a class="tl" href="https://deilig.dk/">See deilig.dk →</a>
+    </div>
+   </div>
+  </article>
+  <div class="ex-rest grid">
   <p class="label"><span>01</span><b>Examples</b></p>
   <div class="body ex-top">
    <h2 id="examples-title">See what it could become</h2>
@@ -271,6 +321,7 @@ input::placeholder,textarea::placeholder{color:#8f897f}
      <a class="tl" href="/demoer/fysio/" hreflang="da" aria-label="See the Klinik Kerne physio clinic demo (in Danish)">See demo →</a>
     </li>
    </ul>
+  </div>
   </div>
  </section>
 
@@ -340,7 +391,7 @@ input::placeholder,textarea::placeholder{color:#8f897f}
   <p class="label"><span>05</span><b>FAQ</b></p>
   <div class="body">
    <h2 id="faq-title">Questions</h2>
-   <div class="faq"><details><summary><h3>How much does a website cost?</h3></summary><p>Basic is from $799 and Growth is from $1,499. Custom is quoted on request, and Care is an optional monthly add on at $49 a month. All prices are excl. VAT, so send me a message and you will get a clear, fixed price before we begin.</p></details><details><summary><h3>What is included in the price?</h3></summary><p>Setting up your site is included. Domain and hosting are covered by the Care add on, so you do not pay for them anywhere else. You can use your own logo and photos. If you do not have a logo, I can design one for you by agreement. Photography can be arranged separately.</p></details><details><summary><h3>Do you work with businesses outside Denmark?</h3></summary><p>Yes. I am based in Copenhagen, Denmark, and I work remotely, so it does not matter where your business is. We can talk by phone or video, and you follow the progress through a link.</p></details><details><summary><h3>Do I have to pay for the demo?</h3></summary><p>No. The demo is free and there is no commitment. You see what your site could look like, and only if you want to continue do we agree on a package and a price.</p></details><details><summary><h3>How fast can my site be ready?</h3></summary><p>Usually within a few days once I have your copy, prices and photos. You get a status update every week along the way.</p></details><details><summary><h3>What kinds of businesses do you build for?</h3></summary><p>All kinds, big and small. Smaller shops that often get overlooked are especially welcome. Hair and beauty salons are my main focus, but I also build for cafés, tradespeople and clinics.</p></details><details><summary><h3>Can you help me get found on Google?</h3></summary><p>Every site is built to be fast and mobile friendly. With Growth I also write SEO copy. Nobody can promise a specific ranking on Google, but a good site makes it easier for customers to find you.</p></details><details><summary><h3>Are the example sites in English?</h3></summary><p>The seven example sites are in Danish, because they were made for the Danish market. Your site will be written in the language your customers speak.</p></details></div>
+   <div class="faq"><details><summary><h3>How much does a website cost?</h3></summary><p>Basic is from $799 and Growth is from $1,499. Custom is quoted on request, and Care is an optional monthly add on at $49 a month. All prices are excl. VAT, so send me a message and you will get a clear, fixed price before we begin.</p></details><details><summary><h3>What is included in the price?</h3></summary><p>Setting up your site is included. Domain and hosting are covered by the Care add on, so you do not pay for them anywhere else. You can use your own logo and photos. If you do not have a logo, I can design one for you by agreement. Photography can be arranged separately.</p></details><details><summary><h3>Do you work with businesses outside Denmark?</h3></summary><p>Yes. I am based in Copenhagen, Denmark, and I work remotely, so it does not matter where your business is. We can talk by phone or video, and you follow the progress through a link.</p></details><details><summary><h3>Do I have to pay for the demo?</h3></summary><p>No. The demo is free and there is no commitment. You see what your site could look like, and only if you want to continue do we agree on a package and a price.</p></details><details><summary><h3>How fast can my site be ready?</h3></summary><p>Usually within a few days once I have your copy, prices and photos. You get a status update every week along the way.</p></details><details><summary><h3>What kinds of businesses do you build for?</h3></summary><p>All kinds, big and small. Smaller shops that often get overlooked are especially welcome. Hair and beauty salons are my main focus, but I also build for cafés, tradespeople and clinics.</p></details><details><summary><h3>Can you help me get found on Google?</h3></summary><p>Every site is built to be fast and mobile friendly. With Growth I also write SEO copy. Nobody can promise a specific ranking on Google, but a good site makes it easier for customers to find you.</p></details><details><summary><h3>Are the example sites in English?</h3></summary><p>The seven demo sites are in Danish, because they were made for the Danish market. The Café Deilig case links to the café's own site. Your site will be written in the language your customers speak.</p></details></div>
  </div>
  </section>
 
@@ -367,7 +418,7 @@ input::placeholder,textarea::placeholder{color:#8f897f}
     <p class="form-status" role="status" aria-live="polite"></p>
    </form>
   </div>
-  <footer class="foot"><span>© 2026 ED. Web Works</span><nav aria-label="More pages"><a href="#main">Back to top ↑</a><span><a href="/" hreflang="da" lang="da">DA</a> / EN</span></nav></footer>
+  <footer class="foot"><span class="legal">© 2026 ED. Web Works · CVR 46958713 · Ingrid Marievej 47, 2500 Valby · <a href="mailto:edwebworks@outlook.com">edwebworks@outlook.com</a></span><nav aria-label="More pages"><a href="#main">Back to top ↑</a><span><a href="/" hreflang="da" lang="da">DA</a> / EN</span></nav></footer>
  </section>
 </main>
 <script>
