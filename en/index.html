@@ -100,10 +100,12 @@ h2{font-weight:400;font-size:clamp(30px,3.7vw,54px);line-height:1.06;letter-spac
 .case-head h2{font-weight:400;font-size:clamp(44px,5.6vw,80px);line-height:.96;letter-spacing:-.045em;max-width:none}
 .case-meta{flex:none;font-size:15px;color:var(--g);padding-bottom:10px;text-align:right}
 .case-meta a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
-.case-beats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) minmax(0,1.05fr);gap:28px 36px;margin-top:22px;padding-top:22px;border-top:1px solid var(--line)}
+.case-beats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1.05fr);gap:28px 36px;margin-top:22px;padding-top:22px;border-top:1px solid var(--line)}
 .case-beats h3{font-weight:400;font-size:14px;letter-spacing:-.01em;margin-bottom:8px}
 .case-beats p{color:var(--g)}
-.case-beats p+p{margin-top:12px}
+.case-lines{list-style:none}
+.case-lines li{color:var(--g);padding-top:10px}
+.case-lines li:first-child{padding-top:0}
 .case-beats .result p{color:#3a3733}
 .case-beats .tl{display:inline-block;margin-top:16px;font-size:15px}
 .ex-rest{grid-column:1/-1;margin-top:clamp(72px,10vh,112px);padding-top:28px;border-top:1px solid var(--line)}
@@ -265,19 +267,20 @@ input::placeholder,textarea::placeholder{color:#8f897f}
    <div class="case-beats">
     <div>
      <h3>The challenge</h3>
-     <p>Café Deilig wanted to save money on their marketing and therefore chose to contact me. At the same time, deilig.dk had to be moved from their previous provider before 30 November 2026, without the website, table booking, takeaway and email stopping.</p>
+     <p>Café Deilig wanted to save money on their marketing and therefore chose to contact me. Their site had to leave their previous provider before 30 November 2026.</p>
     </div>
     <div>
      <h3>What I did</h3>
-     <p>I moved their domain, deilig.dk, without downtime and in the café's own name, before the deadline. Their previous provider was shutting down hosting and DNS on 30 November 2026. Table booking, takeaway and email kept working throughout.</p>
-     <p>I checked table booking with DinnerBooking, takeaway with Lifepeaks and email through the move, and tested the DinnerBooking login afterwards.</p>
-     <p>I took over the café's Google business profile and set Google Search Console up again from scratch, so the café owns its own data.</p>
-     <p>I send them a short monthly overview of new Google reviews and of how their Google profile is doing.</p>
-     <p>I am now their single point of contact for the website. Going forward, the collaboration also covers SEO, newsletters, Google Ads and Meta.</p>
+     <ul class="case-lines">
+      <li>Moved the domain, in the café's own name.</li>
+      <li>Took over the Google profile and set Search Console up again.</li>
+      <li>A short monthly overview of reviews and the Google profile.</li>
+      <li>Their single point of contact. SEO, newsletters, Google Ads and Meta are part of the collaboration going forward.</li>
+     </ul>
     </div>
     <div class="result">
      <h3>The result</h3>
-     <p>The move happened without downtime. The website, table booking with DinnerBooking, takeaway with Lifepeaks and email kept working throughout. I now help them with the site on an ongoing basis.</p>
+     <p>No downtime. Table booking with DinnerBooking, takeaway with Lifepeaks and email kept working the whole way. The café now owns its own accounts and data.</p>
      <a class="tl" href="https://deilig.dk/">See deilig.dk →</a>
     </div>
    </div>
