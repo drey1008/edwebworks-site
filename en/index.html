@@ -100,9 +100,10 @@ h2{font-weight:400;font-size:clamp(30px,3.7vw,54px);line-height:1.06;letter-spac
 .case-head h2{font-weight:400;font-size:clamp(44px,5.6vw,80px);line-height:.96;letter-spacing:-.045em;max-width:none}
 .case-meta{flex:none;font-size:15px;color:var(--g);padding-bottom:10px;text-align:right}
 .case-meta a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
-.case-beats{display:grid;grid-template-columns:1.2fr .85fr 1.15fr;gap:28px 36px;margin-top:22px;padding-top:22px;border-top:1px solid var(--line)}
+.case-beats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) minmax(0,1.05fr);gap:28px 36px;margin-top:22px;padding-top:22px;border-top:1px solid var(--line)}
 .case-beats h3{font-weight:400;font-size:14px;letter-spacing:-.01em;margin-bottom:8px}
 .case-beats p{color:var(--g)}
+.case-beats p+p{margin-top:12px}
 .case-beats .result p{color:#3a3733}
 .case-beats .tl{display:inline-block;margin-top:16px;font-size:15px}
 .ex-rest{grid-column:1/-1;margin-top:clamp(72px,10vh,112px);padding-top:28px;border-top:1px solid var(--line)}
@@ -263,12 +264,16 @@ input::placeholder,textarea::placeholder{color:#8f897f}
    </div>
    <div class="case-beats">
     <div>
-     <h3>The problem</h3>
-     <p>Café Deilig needed to move deilig.dk before their previous provider turned off hosting and DNS on 30 November 2026. The website, table booking, takeaway and email had to keep working.</p>
+     <h3>The challenge</h3>
+     <p>Café Deilig wanted to save money on their marketing and therefore chose to contact me. At the same time, deilig.dk had to be moved from their previous provider before 30 November 2026, without the website, table booking, takeaway and email stopping.</p>
     </div>
     <div>
      <h3>What I did</h3>
-     <p>I moved deilig.dk to Cloudflare, in the café's own name, before the deadline.</p>
+     <p>I moved their domain, deilig.dk, without downtime and in the café's own name, before the deadline. Their previous provider was shutting down hosting and DNS on 30 November 2026. Table booking, takeaway and email kept working throughout.</p>
+     <p>I checked table booking with DinnerBooking, takeaway with Lifepeaks and email through the move, and tested the DinnerBooking login afterwards.</p>
+     <p>I took over the café's Google business profile and set Google Search Console up again from scratch, so the café owns its own data.</p>
+     <p>I send them a short monthly overview of new Google reviews and of how their Google profile is doing.</p>
+     <p>I am now their single point of contact for the website. Going forward, the collaboration also covers SEO, newsletters, Google Ads and Meta.</p>
     </div>
     <div class="result">
      <h3>The result</h3>
