@@ -91,9 +91,11 @@ h2{font-weight:400;font-size:clamp(30px,3.7vw,54px);line-height:1.06;letter-spac
 .demo .tl{display:inline-block;margin-top:12px;font-size:15px}
 
 /* case */
+.case-label{display:inline-flex;align-items:center;width:max-content;margin-bottom:22px;padding:8px 14px;font-size:clamp(16px,1.3vw,19px);line-height:1;letter-spacing:-.02em;color:var(--ink);border:1px solid var(--ink);border-radius:99px;background:transparent}
+.case-label b{font-weight:400;letter-spacing:inherit;color:inherit}
 .case{grid-column:1/-1}
-.case-shot{position:relative;margin-left:calc(-1 * var(--pad));margin-right:calc(-1 * var(--pad))}
-.case-shot a{display:block;background:#e7e2d8;aspect-ratio:16/9;overflow:hidden}
+.case-shot{position:relative}
+.case-shot a{display:block;background:#e7e2d8;aspect-ratio:16/9;overflow:hidden;border:1px solid var(--line)}
 .case-shot img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .case-shot a:hover img{transform:scale(1.015)}
 .case-kicker{display:inline-block;font-size:13px;line-height:1;padding:6px 10px;border:1px solid var(--ink);border-radius:99px;margin-bottom:14px}
@@ -242,7 +244,8 @@ input::placeholder,textarea::placeholder{color:#8f897f}
   </div>
  </section>
 
- <section id="eksempler" class="sec w grid" aria-label="Kunde og eksempler">
+ <section id="eksempler" class="sec w grid" aria-label="Cases og eksempler">
+  <p class="label case-label"><b>Cases</b></p>
   <article class="case" aria-labelledby="case-deilig">
    <div class="case-shot">
     <a href="https://deilig.dk/" tabindex="-1" aria-hidden="true"><img src="cases/deilig.webp" alt="Forsiden på deilig.dk" width="1600" height="900"></a>
